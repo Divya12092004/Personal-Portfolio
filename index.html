@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Divya P | Cybersecurity Portfolio</title>
+    <meta name="description" content="Divya's professional portfolio showcasing cybersecurity skills, networking fundamentals, and security projects.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Fira+Code:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav id="navbar">
+        <div class="nav-content">
+            <a href="#home" class="logo">D<span>_</span>P</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="home" class="hero section">
+        <div class="hero-content fade-in">
+            <div class="hero-text">
+                <p class="greeting">Hi, my name is</p>
+                <h1 class="glitch-text">Divya P</h1>
+                <h2 class="sub-heading">Aspiring Security Analyst.</h2>
+                <p class="hero-desc">I am a motivated Cyber Security fresher with a strong foundation in networking, security fundamentals, and vulnerability assessment. Passionate about threat detection and security monitoring.</p>
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+            </div>
+            <div class="hero-image-wrapper">
+                <img src="assets/hero2.png" alt="Divya P Portrait" class="hero-image">
+                <div class="image-backdrop"></div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="about section fade-in">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <p>Hello! I'm Divya, a passionate cybersecurity enthusiast located in Chennai, India. I am looking to start my career in cybersecurity and contribute to threat detection, incident response, and security analysis.</p>
+                <p>I am currently pursuing my <strong>B.E Computer Science (Cyber Security)</strong> at SSIT Chennai (2022–2026). My goal is to build secure digital infrastructures and defend against emerging threats.</p>
+                
+                <h3 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--text-primary);">Certifications</h3>
+                <div class="tags">
+                    <span>NPTEL Software Testing</span>
+                    <span>AWS Solutions Architecture (Forage)</span>
+                    <span>NPTEL IoT</span>
+                    <span>Cybersecurity Analyst (Forage)</span>
+                    <span>Telstra Cybersecurity (Forage)</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills section fade-in">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>Security & Tools</h3>
+                    <div class="tags">
+                        <span>OWASP Top 10</span>
+                        <span>Vulnerability Assessment</span>
+                        <span>Ethical Hacking</span>
+                        <span>Wireshark</span>
+                        <span>Nmap</span>
+                        <span>Burp Suite</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <h3>Networking</h3>
+                    <div class="tags">
+                        <span>TCP/IP</span>
+                        <span>DNS</span>
+                        <span>HTTP/HTTPS</span>
+                        <span>VPN</span>
+                        <span>Firewalls</span>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <h3>Programming</h3>
+                    <div class="tags">
+                        <span>Python</span>
+                        <span>Java</span>
+                        <span>JavaScript</span>
+                        <span>HTML / CSS</span>
+                        <span>MySQL</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="experience section fade-in">
+            <h2 class="section-title">Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-role">Data Science Intern</h3>
+                        <h4 class="timeline-company">HDLC Technologies</h4>
+                        <p>Built ML models for mobile price prediction, gaining valuable experience in data analysis and model training methodologies.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-role">Project Developer</h3>
+                        <h4 class="timeline-company">Chennai Metro Rail</h4>
+                        <p>Developed an AI-based parking system with number plate recognition and face authentication to enhance security and streamline operations.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects section">
+            <h2 class="section-title fade-in">Projects</h2>
+            
+            <div class="project-showcase fade-in">
+                <div class="project-image">
+                    <img src="assets/dashboard2.png" alt="Network Packet Sniffer UI">
+                </div>
+                <div class="project-info">
+                    <h3 class="project-title">Network Packet Sniffer</h3>
+                    <div class="project-description">
+                        <p>Built using Python and Scapy to actively capture and analyze real-time network traffic. The tool detects suspicious packets and anomalous network behavior to prevent unauthorized access.</p>
+                    </div>
+                    <ul class="project-tech">
+                        <li>Python</li>
+                        <li>Scapy</li>
+                        <li>Wireshark</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="project-showcase alt fade-in">
+                <div class="project-info">
+                    <h3 class="project-title">Threat Zone Detection System</h3>
+                    <div class="project-description">
+                        <p>Developed a complex system to predict explosion impact and improve emergency responses using comprehensive data analysis techniques and mapping tools.</p>
+                    </div>
+                    <ul class="project-tech">
+                        <li>Data Analysis</li>
+                        <li>Python</li>
+                        <li>ML Models</li>
+                    </ul>
+                </div>
+                <div class="project-image">
+                    <img src="assets/mobile2.png" alt="Threat Zone Map UI">
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact section fade-in">
+            <h2 class="section-title text-center">Get In Touch</h2>
+            <p class="contact-desc">I am currently looking for opportunities as a SOC Analyst, Security Analyst, or similar roles. Whether you have a question or an opportunity, I'll try my best to get back to you!</p>
+            <div style="margin-bottom: 2rem; color: var(--text-secondary); text-align: center;">
+                <p>📍 Chennai, India</p>
+                <p>📱 +91 6369251253</p>
+            </div>
+            <a href="mailto:divyapurushothamanoffical@gmail.com" class="btn btn-primary btn-large">Email Me</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>Built with precision by Divya P. Powered by modern web security standards.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
